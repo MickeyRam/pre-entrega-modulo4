@@ -36,7 +36,7 @@ GROUP BY c.nombre
 HAVING  COUNT(v.venta_id) < 1;
 
 
--- 6. Desarrollá la consulta "Top de compras por cliente":
+-- 3. Desarrollá la consulta "Top de compras por cliente":
 -- Esta consulta permite identificar clientes que tienen un registro pero no una compra 
 -- El negocio puede implementar una estrategia con estos 
 -- clientes para incentivar su primera compra 
